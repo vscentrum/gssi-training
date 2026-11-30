@@ -85,6 +85,74 @@ VSC support staff will be around to answer questions and provide hands-on help t
 
 The slides of the presentations can be found [here](slides-20261014.pdf).
 
+## Recordings
+
+### Part 1/11: Introduction
+
+[![Part 1/11: Introduction](https://i.ytimg.com/vi/Jd3v5UC3GL4/hqdefault.jpg)](https://youtu.be/Jd3v5UC3GL4)
+
+*presented by Kenneth Hoste (Ghent University)*
+
+### Part 2/11: Central software stack and environment modules
+
+[![Part 2/11: Central software stack and environment modules](https://i.ytimg.com/vi/Jd3v5UC3GL4/hqdefault.jpg)](https://youtu.be/Jd3v5UC3GL4?t=705)
+
+*presented by Robin Verschoren (University of Antwerp)*
+
+### Part 3/11: EESSI
+
+[![Part 3/11: EESSI](https://i.ytimg.com/vi/Jd3v5UC3GL4/hqdefault.jpg)](https://youtu.be/Jd3v5UC3GL4?t=1199)
+
+*presented by Lara Peeters (Ghent University)*
+
+### Part 4/11: Using Apptainer containers
+
+[![Part 4/11: Using Apptainer containers](https://i.ytimg.com/vi/Jd3v5UC3GL4/hqdefault.jpg)](https://youtu.be/Jd3v5UC3GL4?t=1920)
+
+*presented by Sam Moors (VUB)*
+
+### Part 5/11: Conda / Mamba / Pixi
+
+[![Part 5/11: Conda / Mamba / Pixi](https://i.ytimg.com/vi/Jd3v5UC3GL4/hqdefault.jpg)](https://youtu.be/Jd3v5UC3GL4?t=2815)
+
+*presented by Maxime Van den Bossche (KU Leuven)*
+
+### Part 6/11: Python: pip + venv
+
+[![Part 6/11: Python: pip + venv](https://i.ytimg.com/vi/Jd3v5UC3GL4/hqdefault.jpg)](https://youtu.be/Jd3v5UC3GL4?t=3939)
+
+*presented by Steven Vandenbrande (KU Leuven)*
+
+### Part 7/11: Other language package managers
+
+[![Part 7/11: Other language package managers](https://i.ytimg.com/vi/Jd3v5UC3GL4/hqdefault.jpg)](https://youtu.be/Jd3v5UC3GL4?t=4748)
+
+*presented by Jarne Renders (VUB)*
+
+### Part 8/11: Software compilation
+
+[![Part 8/11: Software compilation](https://i.ytimg.com/vi/Jd3v5UC3GL4/hqdefault.jpg)](https://youtu.be/Jd3v5UC3GL4?t=5858)
+
+*presented by Cintia Willemyns (VUB)*
+
+### Part 9/11: Building Apptainer containers
+
+[![Part 9/11: Building Apptainer containers](https://i.ytimg.com/vi/Jd3v5UC3GL4/hqdefault.jpg)](https://youtu.be/Jd3v5UC3GL4?t=6898)
+
+*presented by Sam Moors (VUB)*
+
+### Part 10/11: EasyBuild + Spack
+
+[![Part 10/11: EasyBuild + Spack](https://i.ytimg.com/vi/Jd3v5UC3GL4/hqdefault.jpg)](https://youtu.be/Jd3v5UC3GL4?t=7652)
+
+*presented by Kenneth Hoste (Ghent University)*
+
+### Part 11/11: Conclusions
+
+[![Part 11/11: Conclusions](https://i.ytimg.com/vi/Jd3v5UC3GL4/hqdefault.jpg)](https://youtu.be/Jd3v5UC3GL4?t=8811)
+
+*presented by Kenneth Hoste (Ghent University)*
+
 ## Exercises
 
 The following links provide instructions for the exercises related to each tool
