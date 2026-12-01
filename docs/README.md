@@ -87,71 +87,60 @@ The slides of the presentations can be found [here](slides-20261014.pdf).
 
 ## Recordings
 
-### Part 1/11: Introduction
+The full recording of the presentations is available below.
+Click a timestamp in the list of chapters to jump to that part of the video.
 
-[![Part 1/11: Introduction](https://i.ytimg.com/vi/Jd3v5UC3GL4/hqdefault.jpg)](https://youtu.be/Jd3v5UC3GL4)
+<div style="max-width: 1622px; margin: auto;">
+  <iframe
+    id="youtube-player"
+    style="width: 100%; aspect-ratio: 16/9; border: 0;"
+    src="https://www.youtube.com/embed/Jd3v5UC3GL4?enablejsapi=1"
+    title="Getting Scientific Software Installed 2026 | VSC Training"
+    referrerpolicy="strict-origin-when-cross-origin"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+    allowfullscreen>
+  </iframe>
+</div>
 
-*presented by Kenneth Hoste (Ghent University)*
+### Chapters
 
-### Part 2/11: Central software stack and environment modules
+<ul>
+    <li><a href="https://youtu.be/Jd3v5UC3GL4?t=0" onclick="jumpTo(0); return false;"><code>00:00:00</code></a> <strong>Introduction</strong><br><em>presented by Kenneth Hoste (Ghent University)</em></li>
+    <li><a href="https://youtu.be/Jd3v5UC3GL4?t=704" onclick="jumpTo(704); return false;"><code>00:11:44</code></a> <strong>Central software stack + environment modules</strong><br><em>presented by Robin Verschoren (University of Antwerp)</em></li>
+    <li><a href="https://youtu.be/Jd3v5UC3GL4?t=1192" onclick="jumpTo(1192); return false;"><code>00:19:52</code></a> <strong>European Environment for Scientific Software Installations (EESSI)</strong><br><em>presented by Lara Peeters (Ghent University)</em></li>
+    <li><a href="https://youtu.be/Jd3v5UC3GL4?t=1918" onclick="jumpTo(1918); return false;"><code>00:31:58</code></a> <strong>Using Apptainer containers</strong><br><em>presented by Sam Moors (VUB)</em></li>
+    <li><a href="https://youtu.be/Jd3v5UC3GL4?t=2813" onclick="jumpTo(2813); return false;"><code>00:46:53</code></a> <strong>Conda / Mamba / Pixi</strong><br><em>presented by Maxime Van den Bossche (KU Leuven)</em></li>
+    <li><a href="https://youtu.be/Jd3v5UC3GL4?t=3937" onclick="jumpTo(3937); return false;"><code>01:05:37</code></a> <strong>Python: pip + venv</strong><br><em>presented by Steven Vandenbrande (KU Leuven)</em></li>
+    <li><a href="https://youtu.be/Jd3v5UC3GL4?t=4740" onclick="jumpTo(4740); return false;"><code>01:19:00</code></a> <strong>Other language package managers: R, Julia</strong><br><em>presented by Jarne Renders (VUB)</em></li>
+    <li><a href="https://youtu.be/Jd3v5UC3GL4?t=5853" onclick="jumpTo(5853); return false;"><code>01:37:33</code></a> <strong>Software compilation</strong><br><em>presented by Cintia Willemyns (VUB)</em></li>
+    <li><a href="https://youtu.be/Jd3v5UC3GL4?t=6898" onclick="jumpTo(6898); return false;"><code>01:54:58</code></a> <strong>Building Apptainer containers</strong><br><em>presented by Sam Moors (VUB)</em></li>
+    <li><a href="https://youtu.be/Jd3v5UC3GL4?t=7649" onclick="jumpTo(7649); return false;"><code>02:07:29</code></a> <strong>EasyBuild + Spack</strong><br><em>presented by Kenneth Hoste (Ghent University)</em></li>
+    <li><a href="https://youtu.be/Jd3v5UC3GL4?t=8810" onclick="jumpTo(8810); return false;"><code>02:26:50</code></a> <strong>When should I use which tool + Conclusions</strong><br><em>presented by Kenneth Hoste (Ghent University)</em></li>
+</ul>
 
-[![Part 2/11: Central software stack and environment modules](https://i.ytimg.com/vi/Jd3v5UC3GL4/hqdefault.jpg)](https://youtu.be/Jd3v5UC3GL4?t=705)
+<script src="https://www.youtube.com/iframe_api"></script>
+<script>
+  var player;
+  var playerReady = false;
 
-*presented by Robin Verschoren (University of Antwerp)*
+  function onYouTubeIframeAPIReady() {
+    player = new YT.Player('youtube-player', {
+      events: { onReady: function () { playerReady = true; } }
+    });
+  }
 
-### Part 3/11: EESSI
-
-[![Part 3/11: EESSI](https://i.ytimg.com/vi/Jd3v5UC3GL4/hqdefault.jpg)](https://youtu.be/Jd3v5UC3GL4?t=1199)
-
-*presented by Lara Peeters (Ghent University)*
-
-### Part 4/11: Using Apptainer containers
-
-[![Part 4/11: Using Apptainer containers](https://i.ytimg.com/vi/Jd3v5UC3GL4/hqdefault.jpg)](https://youtu.be/Jd3v5UC3GL4?t=1920)
-
-*presented by Sam Moors (VUB)*
-
-### Part 5/11: Conda / Mamba / Pixi
-
-[![Part 5/11: Conda / Mamba / Pixi](https://i.ytimg.com/vi/Jd3v5UC3GL4/hqdefault.jpg)](https://youtu.be/Jd3v5UC3GL4?t=2815)
-
-*presented by Maxime Van den Bossche (KU Leuven)*
-
-### Part 6/11: Python: pip + venv
-
-[![Part 6/11: Python: pip + venv](https://i.ytimg.com/vi/Jd3v5UC3GL4/hqdefault.jpg)](https://youtu.be/Jd3v5UC3GL4?t=3939)
-
-*presented by Steven Vandenbrande (KU Leuven)*
-
-### Part 7/11: Other language package managers
-
-[![Part 7/11: Other language package managers](https://i.ytimg.com/vi/Jd3v5UC3GL4/hqdefault.jpg)](https://youtu.be/Jd3v5UC3GL4?t=4748)
-
-*presented by Jarne Renders (VUB)*
-
-### Part 8/11: Software compilation
-
-[![Part 8/11: Software compilation](https://i.ytimg.com/vi/Jd3v5UC3GL4/hqdefault.jpg)](https://youtu.be/Jd3v5UC3GL4?t=5858)
-
-*presented by Cintia Willemyns (VUB)*
-
-### Part 9/11: Building Apptainer containers
-
-[![Part 9/11: Building Apptainer containers](https://i.ytimg.com/vi/Jd3v5UC3GL4/hqdefault.jpg)](https://youtu.be/Jd3v5UC3GL4?t=6898)
-
-*presented by Sam Moors (VUB)*
-
-### Part 10/11: EasyBuild + Spack
-
-[![Part 10/11: EasyBuild + Spack](https://i.ytimg.com/vi/Jd3v5UC3GL4/hqdefault.jpg)](https://youtu.be/Jd3v5UC3GL4?t=7652)
-
-*presented by Kenneth Hoste (Ghent University)*
-
-### Part 11/11: Conclusions
-
-[![Part 11/11: Conclusions](https://i.ytimg.com/vi/Jd3v5UC3GL4/hqdefault.jpg)](https://youtu.be/Jd3v5UC3GL4?t=8811)
-
-*presented by Kenneth Hoste (Ghent University)*
+  function jumpTo(seconds) {
+    var iframe = document.getElementById('youtube-player');
+    if (playerReady) {
+      player.seekTo(seconds, true);
+      player.playVideo();
+    } else {
+      // Player API not (yet) available: reload the embed at the requested time
+      iframe.src = 'https://www.youtube.com/embed/Jd3v5UC3GL4?enablejsapi=1&autoplay=1&start=' + seconds;
+    }
+    iframe.scrollIntoView({ behavior: 'smooth', block: 'center' });
+  }
+</script>
 
 ## Exercises
 
